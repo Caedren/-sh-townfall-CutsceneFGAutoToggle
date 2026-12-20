@@ -9,14 +9,11 @@ jobs:
   build:
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: ilammy/msvc-dev-cmd@v1
-        with:
-          arch: x64
+      - uses: actions/checkout@v5
       - name: Build
         shell: cmd
         run: build_msvc.bat
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: CutsceneFGAutoToggle
           path: build/CutsceneFGAutoToggle.asi
