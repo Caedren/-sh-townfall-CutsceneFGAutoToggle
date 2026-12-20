@@ -4,7 +4,9 @@ Turns OptiScaler frame generation **off during cutscenes** and **back on afterwa
 
 With frame gen on, Townfall's cutscenes show a frame-skip effect at camera cuts: at each hard cut the engine resets its temporal history, so interpolated frames are dropped or wrong and frame pacing breaks. With frame gen off during cutscenes, they stay smooth.
 
-Download: https://www.nexusmods.com/silenthilltownfall/mods/166
+Download: 
+- Nexusmods : https://www.nexusmods.com/silenthilltownfall/mods/166
+- Github : https://github.com/Caedren/-sh-townfall-CutsceneFGAutoToggle
 
 ## How it works
 
